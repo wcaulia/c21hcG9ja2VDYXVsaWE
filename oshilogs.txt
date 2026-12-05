@@ -12,49 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Caulia =====
-[1]Caulia      |05:39:48 | 04-12-2026| login OK @wcaulia | score=3890 rank=1759
-[1]Caulia      |05:39:48 | 04-12-2026| serverTime=2026-12-04T05:39:47.000Z local=2026-12-04T05:39:48.021Z
+[1]Caulia      |13:55:59 | 05-12-2026| login OK @wcaulia | score=3980 rank=1636
+[1]Caulia      |13:55:59 | 05-12-2026| serverTime=2026-12-05T13:55:58.000Z local=2026-12-05T13:55:59.032Z
 --> [1]Caulia menjalankan: Claim Daily
-[1]Caulia      |05:39:49 | 04-12-2026| daily: OK +10 poin score=3900
---> [1]Caulia menjalankan: Auto All Tasks (8 pending)
-[1]Caulia      |05:39:50 | 04-12-2026| [1/8] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725344108569377
-[1]Caulia      |05:39:50 | 04-12-2026| delay 10s...
-[1]Caulia      |05:40:02 | 04-12-2026| [2/8] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725471450448538
-[1]Caulia      |05:40:02 | 04-12-2026| delay 10s...
-[1]Caulia      |05:40:14 | 04-12-2026| [3/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725579359684081
-[1]Caulia      |05:40:14 | 04-12-2026| delay 10s...
-[1]Caulia      |05:40:25 | 04-12-2026| [4/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725829121749259
-[1]Caulia      |05:40:25 | 04-12-2026| delay 10s...
-[1]Caulia      |05:40:37 | 04-12-2026| [5/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725701432516663
-[1]Caulia      |05:40:37 | 04-12-2026| delay 10s...
-[1]Caulia      |05:40:48 | 04-12-2026| [6/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725845834830085
-[1]Caulia      |05:40:48 | 04-12-2026| delay 10s...
-[1]Caulia      |05:41:00 | 04-12-2026| [7/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725696708841045
-[1]Caulia      |05:41:00 | 04-12-2026| delay 10s...
-[1]Caulia      |05:41:11 | 04-12-2026| [8/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212871919101660 | proof=https://x.com/wcaulia/status/2128725732196356980
-[1]Caulia      |05:41:11 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Caulia      |05:41:12 | 04-12-2026| [1/1] b78611b4 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b78611b4-a882-42bb-b57f-9c5afa7f6773","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128719191016608 | proof=https://x.com/wcaulia/status/2128725838756592594
+[1]Caulia      |13:56:00 | 05-12-2026| daily ERROR: daily http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Caulia menjalankan: Auto All Tasks (9 pending)
+[1]Caulia      |13:56:02 | 05-12-2026| [1/9] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129212675179038882
+[1]Caulia      |13:56:02 | 05-12-2026| delay 10s...
+[1]Caulia      |13:56:13 | 05-12-2026| [2/9] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129212909802603342
+[1]Caulia      |13:56:13 | 05-12-2026| delay 10s...
+[1]Caulia      |13:56:24 | 05-12-2026| [3/9] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129212746611244662
+[1]Caulia      |13:56:24 | 05-12-2026| delay 10s...
+[1]Caulia      |13:56:35 | 05-12-2026| [4/9] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129213045128175987
+[1]Caulia      |13:56:35 | 05-12-2026| delay 10s...
+[1]Caulia      |13:56:46 | 05-12-2026| [5/9] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129212903005599001
+[1]Caulia      |13:56:46 | 05-12-2026| delay 10s...
+[1]Caulia      |13:56:57 | 05-12-2026| [6/9] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129212815507238416
+[1]Caulia      |13:56:57 | 05-12-2026| delay 10s...
+[1]Caulia      |13:57:09 | 05-12-2026| [7/9] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129213026154419911
+[1]Caulia      |13:57:09 | 05-12-2026| delay 10s...
+[1]Caulia      |13:57:20 | 05-12-2026| [8/9] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129213028190778844
+[1]Caulia      |13:57:20 | 05-12-2026| delay 10s...
+[1]Caulia      |13:57:31 | 05-12-2026| [9/9] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/wcaulia/status/2129213183944447920
+[1]Caulia      |13:57:31 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Caulia      |13:57:32 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/wcaulia/status/2129212984041373403
 --> [1]Caulia menjalankan: Watch Anime
-[1]Caulia      |05:41:13 | 04-12-2026| watch: semua video sudah completed
+[1]Caulia      |13:57:33 | 05-12-2026| watch: semua video sudah completed
 --> [1]Caulia menjalankan: Read Article
-[1]Caulia      |05:41:13 | 04-12-2026| news: 37/38 artikel selesai dibaca
-[1]Caulia      |05:41:14 | 04-12-2026| mint eligibility: {"userId":"1635598125447659520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wcaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Caulia      |05:41:21 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
+[1]Caulia      |13:57:33 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Caulia      |13:57:34 | 05-12-2026| mint eligibility: {"userId":"1635598125447659520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wcaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Caulia      |13:57:34 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Caulia menjalankan: Quiz Anime
 --> [1]Caulia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Caulia      |05:41:24 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Caulia      |05:41:24 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Caulia      |05:41:24 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Caulia      |05:41:24 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Caulia      |13:57:35 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Caulia menjalankan: Claim Missions
-[1]Caulia      |05:41:25 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Caulia      |05:41:25 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Caulia      |05:41:25 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Caulia      |13:57:35 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Caulia menjalankan: Check Eligibility
 
 --- eligibility [1]Caulia ---
-  @wcaulia | score=3890 rank=1759
-  tasks    [############--------] 11/19
+  @wcaulia | score=3980 rank=1636
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Caulia menjalankan: Read Manga
-[1]Caulia      |05:41:27 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Caulia      |13:57:38 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Caulia menjalankan: Get Gift
-[1]Caulia      |05:41:29 | 04-12-2026| gift: 3/12 belum diterima
-[1]Caulia      |05:41:30 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Caulia      |05:41:32 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Caulia      |05:41:35 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Caulia      |13:57:39 | 05-12-2026| gift: 3/12 belum diterima
+[1]Caulia      |13:57:40 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Caulia      |13:57:42 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Caulia      |13:57:44 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Caulia menjalankan: Setup Profile
-[1]Caulia      |05:41:37 | 04-12-2026| profile: bio="https://x.com/wcaulia" fav=kagura rewardAt=1791682160
-[1]Caulia      |05:41:37 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Caulia      |13:57:47 | 05-12-2026| profile: bio="https://x.com/wcaulia" fav=kagura rewardAt=1791682160
+[1]Caulia      |13:57:47 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Caulia menjalankan: Bind Wallet
-[1]Caulia      |05:41:38 | 04-12-2026| wallet: sudah terikat 9B4qC8JrSz... (solana)
+[1]Caulia      |13:57:47 | 05-12-2026| wallet: sudah terikat 9B4qC8JrSz... (solana)
 
 == RINGKASAN ==
-- Caulia: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Caulia: daily=- | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
